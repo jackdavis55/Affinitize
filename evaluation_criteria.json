@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "disclaimer": "Not official WANO criteria. Replace with authorised criteria where permitted.",
+  "criteria": [
+    {
+      "id": "WP-01",
+      "domain": "Work preparation",
+      "objective": "Personnel identify task-specific hazards, contingencies and responsibilities before work.",
+      "expectedBehaviours": [
+        "Personnel identify task-specific hazards, contingencies and responsibilities before work."
+      ],
+      "source": "Illustrative independently authored criterion; not official WANO text"
+    },
+    {
+      "id": "HU-01",
+      "domain": "Human performance",
+      "objective": "Personnel consistently use applicable error prevention tools and procedures.",
+      "expectedBehaviours": [
+        "Personnel consistently use applicable error prevention tools and procedures."
+      ],
+      "source": "Illustrative independently authored criterion; not official WANO text"
+    },
+    {
+      "id": "LE-01",
+      "domain": "Leadership and supervision",
+      "objective": "Supervisors identify and correct deviations and reinforce standards in the field.",
+      "expectedBehaviours": [
+        "Supervisors identify and correct deviations and reinforce standards in the field."
+      ],
+      "source": "Illustrative independently authored criterion; not official WANO text"
+    },
+    {
+      "id": "CO-01",
+      "domain": "Communication and turnover",
+      "objective": "Teams transfer accurate information about equipment status, outstanding actions and responsibilities.",
+      "expectedBehaviours": [
+        "Teams transfer accurate information about equipment status, outstanding actions and responsibilities."
+      ],
+      "source": "Illustrative independently authored criterion; not official WANO text"
+    },
+    {
+      "id": "OL-01",
+      "domain": "Organisational learning",
+      "objective": "Teams use operating experience to anticipate errors and verify that lessons are applied.",
+      "expectedBehaviours": [
+        "Teams use operating experience to anticipate errors and verify that lessons are applied."
+      ],
+      "source": "Illustrative independently authored criterion; not official WANO text"
+    }
+  ]
+}

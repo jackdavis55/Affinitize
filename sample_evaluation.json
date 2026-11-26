@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 1,
+  "evaluation": {
+    "id": "EVAL-DEMO",
+    "plant": "Fictional Riverbend Training Station",
+    "fictional": true
+  },
+  "observations": [
+    {
+      "id": "OBS-001",
+      "eventId": "EVT-001",
+      "date": "2026-05-01",
+      "observerId": "EVAL-2",
+      "function": "Maintenance",
+      "activity": "Pre-job briefing",
+      "location": "Fictional training or general work area",
+      "facts": "The briefing ended without discussing the contingency for loss of lighting; the task briefing checklist required this discussion. The briefing leader also closed the briefing without assigning the checklist-required action owner.",
+      "expectedStandard": "WP-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-002",
+      "eventId": "EVT-002",
+      "date": "2026-05-01",
+      "observerId": "EVAL-3",
+      "function": "Operations",
+      "activity": "Work preparation",
+      "location": "Fictional training or general work area",
+      "facts": "The team began its briefing without allocating the checklist-required roles; the observer confirmed the roles remained unassigned at briefing close.",
+      "expectedStandard": "WP-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-003",
+      "eventId": "EVT-003",
+      "date": "2026-05-01",
+      "observerId": "EVAL-1",
+      "function": "Engineering",
+      "activity": "Field inspection preparation",
+      "location": "Fictional training or general work area",
+      "facts": "The briefing checklist required discussion of access hazards; the team closed the briefing without discussing them.",
+      "expectedStandard": "WP-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-004",
+      "eventId": "EVT-004",
+      "date": "2026-05-02",
+      "observerId": "EVAL-2",
+      "function": "Maintenance",
+      "activity": "Training mock-up",
+      "location": "Fictional training or general work area",
+      "facts": "A technician completed a simulated step without the self-check required by the exercise instructions.",
+      "expectedStandard": "HU-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-005",
+      "eventId": "EVT-005",
+      "date": "2026-05-02",
+      "observerId": "EVAL-3",
+      "function": "Operations",
+      "activity": "Simulator exercise",
+      "location": "Fictional training or general work area",
+      "facts": "An operator performed two simulated steps from memory despite the exercise requirement for step-by-step procedure use.",
+      "expectedStandard": "HU-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-006",
+      "eventId": "EVT-006",
+      "date": "2026-05-02",
+      "observerId": "EVAL-1",
+      "function": "Electrical",
+      "activity": "Training mock-up",
+      "location": "Fictional training or general work area",
+      "facts": "A worker proceeded past a simulated verification point without the independent check specified in the exercise.",
+      "expectedStandard": "HU-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-007",
+      "eventId": "EVT-007",
+      "date": "2026-05-03",
+      "observerId": "EVAL-2",
+      "function": "Maintenance",
+      "activity": "Field coaching",
+      "location": "Fictional training or general work area",
+      "facts": "A supervisor observed a worker omit a required briefing item and ended the observation without addressing it.",
+      "expectedStandard": "LE-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-008",
+      "eventId": "EVT-008",
+      "date": "2026-05-03",
+      "observerId": "EVAL-3",
+      "function": "Operations",
+      "activity": "Simulator coaching",
+      "location": "Fictional training or general work area",
+      "facts": "A supervisor observed an omitted exercise self-check and completed the debrief without discussing it.",
+      "expectedStandard": "LE-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-009",
+      "eventId": "EVT-009",
+      "date": "2026-05-03",
+      "observerId": "EVAL-1",
+      "function": "Engineering",
+      "activity": "Field oversight",
+      "location": "Fictional training or general work area",
+      "facts": "A supervisor noted an incomplete inspection checklist but did not discuss the omission with the team before closing the review.",
+      "expectedStandard": "LE-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-010",
+      "eventId": "EVT-010",
+      "date": "2026-05-04",
+      "observerId": "EVAL-2",
+      "function": "Operations",
+      "activity": "Shift turnover exercise",
+      "location": "Fictional training or general work area",
+      "facts": "The outgoing team did not mention an outstanding simulated action required by the turnover checklist.",
+      "expectedStandard": "CO-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-011",
+      "eventId": "EVT-011",
+      "date": "2026-05-04",
+      "observerId": "EVAL-3",
+      "function": "Maintenance",
+      "activity": "Team handover",
+      "location": "Fictional training or general work area",
+      "facts": "A handover ended without identifying the owner of an open work item as required by the handover form.",
+      "expectedStandard": "CO-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-012",
+      "eventId": "EVT-012",
+      "date": "2026-05-04",
+      "observerId": "EVAL-1",
+      "function": "Engineering",
+      "activity": "Project handover",
+      "location": "Fictional training or general work area",
+      "facts": "The receiving team was not told of an unresolved document review recorded on the required handover list.",
+      "expectedStandard": "CO-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-013",
+      "eventId": "EVT-013",
+      "date": "2026-05-05",
+      "observerId": "EVAL-2",
+      "function": "Operations",
+      "activity": "Simulator briefing",
+      "location": "Fictional training or general work area",
+      "facts": "The team discussed a relevant prior training event, rehearsed a prevention measure and demonstrated it during the exercise.",
+      "expectedStandard": "OL-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-014",
+      "eventId": "EVT-014",
+      "date": "2026-05-05",
+      "observerId": "EVAL-3",
+      "function": "Maintenance",
+      "activity": "Training workshop",
+      "location": "Fictional training or general work area",
+      "facts": "The team used a prior mock-up error to redesign its practice briefing and verified the revised approach in a second exercise.",
+      "expectedStandard": "OL-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-015",
+      "eventId": "EVT-015",
+      "date": "2026-05-05",
+      "observerId": "EVAL-1",
+      "function": "Engineering",
+      "activity": "Peer learning session",
+      "location": "Fictional training or general work area",
+      "facts": "Engineers used a previous fictional review error to introduce a peer challenge and demonstrated that it detected the same error in a practice case.",
+      "expectedStandard": "OL-01",
+      "status": "validated",
+      "fictional": true
+    },
+    {
+      "id": "OBS-016",
+      "eventId": "EVT-016",
+      "date": "2026-05-06",
+      "observerId": "EVAL-2",
+      "function": "Maintenance",
+      "activity": "Briefing follow-up",
+      "location": "Fictional training or general work area",
+      "facts": "The observer arrived after the briefing began and could not establish whether contingencies had been discussed.",
+      "expectedStandard": "WP-01",
+      "status": "draft",
+      "fictional": true
+    }
+  ],
+  "aspects": [
+    {
+      "id": "OBS-001-A",
+      "observationId": "OBS-001",
+      "excerpt": "The briefing ended without discussing the contingency for loss of lighting; the task briefing checklist required this discussion.",
+      "summary": "Contingency not discussed",
+      "polarity": "gap",
+      "criterionIds": [
+        "WP-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-002-A",
+      "observationId": "OBS-002",
+      "excerpt": "The team began its briefing without allocating the checklist-required roles; the observer confirmed the roles remained unassigned at briefing close.",
+      "summary": "Roles not allocated",
+      "polarity": "gap",
+      "criterionIds": [
+        "WP-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-003-A",
+      "observationId": "OBS-003",
+      "excerpt": "The briefing checklist required discussion of access hazards; the team closed the briefing without discussing them.",
+      "summary": "Access hazards omitted",
+      "polarity": "gap",
+      "criterionIds": [
+        "WP-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-004-A",
+      "observationId": "OBS-004",
+      "excerpt": "A technician completed a simulated step without the self-check required by the exercise instructions.",
+      "summary": "Required self-check omitted",
+      "polarity": "gap",
+      "criterionIds": [
+        "HU-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-005-A",
+      "observationId": "OBS-005",
+      "excerpt": "An operator performed two simulated steps from memory despite the exercise requirement for step-by-step procedure use.",
+      "summary": "Procedure not used as required",
+      "polarity": "gap",
+      "criterionIds": [
+        "HU-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-006-A",
+      "observationId": "OBS-006",
+      "excerpt": "A worker proceeded past a simulated verification point without the independent check specified in the exercise.",
+      "summary": "Independent check omitted",
+      "polarity": "gap",
+      "criterionIds": [
+        "HU-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-007-A",
+      "observationId": "OBS-007",
+      "excerpt": "A supervisor observed a worker omit a required briefing item and ended the observation without addressing it.",
+      "summary": "Observed deviation not challenged",
+      "polarity": "gap",
+      "criterionIds": [
+        "LE-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-008-A",
+      "observationId": "OBS-008",
+      "excerpt": "A supervisor observed an omitted exercise self-check and completed the debrief without discussing it.",
+      "summary": "Missed coaching opportunity",
+      "polarity": "gap",
+      "criterionIds": [
+        "LE-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-009-A",
+      "observationId": "OBS-009",
+      "excerpt": "A supervisor noted an incomplete inspection checklist but did not discuss the omission with the team before closing the review.",
+      "summary": "Incomplete checklist not challenged",
+      "polarity": "gap",
+      "criterionIds": [
+        "LE-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-010-A",
+      "observationId": "OBS-010",
+      "excerpt": "The outgoing team did not mention an outstanding simulated action required by the turnover checklist.",
+      "summary": "Outstanding action omitted",
+      "polarity": "gap",
+      "criterionIds": [
+        "CO-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-011-A",
+      "observationId": "OBS-011",
+      "excerpt": "A handover ended without identifying the owner of an open work item as required by the handover form.",
+      "summary": "Action ownership omitted",
+      "polarity": "gap",
+      "criterionIds": [
+        "CO-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-012-A",
+      "observationId": "OBS-012",
+      "excerpt": "The receiving team was not told of an unresolved document review recorded on the required handover list.",
+      "summary": "Open review not communicated",
+      "polarity": "gap",
+      "criterionIds": [
+        "CO-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-013-A",
+      "observationId": "OBS-013",
+      "excerpt": "The team discussed a relevant prior training event, rehearsed a prevention measure and demonstrated it during the exercise.",
+      "summary": "Operating experience translated into demonstrated prevention",
+      "polarity": "positive",
+      "criterionIds": [
+        "OL-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-014-A",
+      "observationId": "OBS-014",
+      "excerpt": "The team used a prior mock-up error to redesign its practice briefing and verified the revised approach in a second exercise.",
+      "summary": "Lesson applied and verified",
+      "polarity": "positive",
+      "criterionIds": [
+        "OL-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-015-A",
+      "observationId": "OBS-015",
+      "excerpt": "Engineers used a previous fictional review error to introduce a peer challenge and demonstrated that it detected the same error in a practice case.",
+      "summary": "Learning applied and effectiveness demonstrated",
+      "polarity": "positive",
+      "criterionIds": [
+        "OL-01"
+      ],
+      "status": "validated"
+    },
+    {
+      "id": "OBS-016-A",
+      "observationId": "OBS-016",
+      "excerpt": "The observer arrived after the briefing began and could not establish whether contingencies had been discussed.",
+      "summary": "Insufficient evidence about contingency discussion",
+      "polarity": "uncertain",
+      "criterionIds": [
+        "WP-01"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "OBS-001-B",
+      "observationId": "OBS-001",
+      "excerpt": "The briefing leader also closed the briefing without assigning the checklist-required action owner.",
+      "summary": "Action owner not assigned",
+      "polarity": "gap",
+      "criterionIds": [
+        "CO-01"
+      ],
+      "status": "validated"
+    }
+  ],
+  "groups": [
+    {
+      "id": "GRP-WP",
+      "title": "Work preparation",
+      "aspectIds": [
+        "OBS-001-A",
+        "OBS-002-A",
+        "OBS-003-A"
+      ],
+      "criterionIds": [
+        "WP-01"
+      ],
+      "type": "afi",
+      "status": "reviewed",
+      "position": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "GRP-HU",
+      "title": "Human performance",
+      "aspectIds": [
+        "OBS-004-A",
+        "OBS-005-A",
+        "OBS-006-A"
+      ],
+      "criterionIds": [
+        "HU-01"
+      ],
+      "type": "afi",
+      "status": "reviewed",
+      "position": {
+        "x": 360,
+        "y": 0
+      }
+    },
+    {
+      "id": "GRP-LE",
+      "title": "Leadership and supervision",
+      "aspectIds": [
+        "OBS-007-A",
+        "OBS-008-A",
+        "OBS-009-A"
+      ],
+      "criterionIds": [
+        "LE-01"
+      ],
+      "type": "afi",
+      "status": "reviewed",
+      "position": {
+        "x": 0,
+        "y": 300
+      }
+    },
+    {
+      "id": "GRP-CO",
+      "title": "Communication and turnover",
+      "aspectIds": [
+        "OBS-010-A",
+        "OBS-011-A",
+        "OBS-012-A",
+        "OBS-001-B"
+      ],
+      "criterionIds": [
+        "CO-01"
+      ],
+      "type": "afi",
+      "status": "reviewed",
+      "position": {
+        "x": 360,
+        "y": 300
+      }
+    },
+    {
+      "id": "GRP-OL",
+      "title": "Organisational learning",
+      "aspectIds": [
+        "OBS-013-A",
+        "OBS-014-A",
+        "OBS-015-A"
+      ],
+      "criterionIds": [
+        "OL-01"
+      ],
+      "type": "strength",
+      "status": "reviewed",
+      "position": {
+        "x": 0,
+        "y": 600
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "AFI-001",
+      "groupIds": [
+        "GRP-WP"
+      ],
+      "type": "afi",
+      "title": "Work preparation",
+      "statement": "Teams do not consistently address required hazards, contingencies and roles during work preparation.",
+      "aspectIds": [
+        "OBS-001-A",
+        "OBS-002-A",
+        "OBS-003-A"
+      ],
+      "status": "candidate",
+      "significance": "Potential reduction in reliability of expected practices; no actual adverse outcome established.",
+      "limitations": "Small fictional sample; validate breadth, applicability and significance before approval.",
+      "contributingFactors": [],
+      "reviewHistory": []
+    },
+    {
+      "id": "AFI-002",
+      "groupIds": [
+        "GRP-HU"
+      ],
+      "type": "afi",
+      "title": "Human performance",
+      "statement": "Personnel do not consistently apply required error prevention tools during observed training activities.",
+      "aspectIds": [
+        "OBS-004-A",
+        "OBS-005-A",
+        "OBS-006-A"
+      ],
+      "status": "candidate",
+      "significance": "Potential reduction in reliability of expected practices; no actual adverse outcome established.",
+      "limitations": "Small fictional sample; validate breadth, applicability and significance before approval.",
+      "contributingFactors": [],
+      "reviewHistory": []
+    },
+    {
+      "id": "AFI-003",
+      "groupIds": [
+        "GRP-LE"
+      ],
+      "type": "afi",
+      "title": "Leadership and supervision",
+      "statement": "Supervisors do not consistently address observed deviations during oversight and coaching.",
+      "aspectIds": [
+        "OBS-007-A",
+        "OBS-008-A",
+        "OBS-009-A"
+      ],
+      "status": "candidate",
+      "significance": "Potential reduction in reliability of expected practices; no actual adverse outcome established.",
+      "limitations": "Small fictional sample; validate breadth, applicability and significance before approval.",
+      "contributingFactors": [],
+      "reviewHistory": []
+    },
+    {
+      "id": "AFI-004",
+      "groupIds": [
+        "GRP-CO"
+      ],
+      "type": "afi",
+      "title": "Communication and turnover",
+      "statement": "Teams do not consistently communicate outstanding actions and ownership during handovers and briefings.",
+      "aspectIds": [
+        "OBS-010-A",
+        "OBS-011-A",
+        "OBS-012-A",
+        "OBS-001-B"
+      ],
+      "status": "candidate",
+      "significance": "Potential reduction in reliability of expected practices; no actual adverse outcome established.",
+      "limitations": "Small fictional sample; validate breadth, applicability and significance before approval.",
+      "contributingFactors": [],
+      "reviewHistory": []
+    },
+    {
+      "id": "STR-001",
+      "groupIds": [
+        "GRP-OL"
+      ],
+      "type": "strength",
+      "title": "Organisational learning",
+      "statement": "Across three functions, teams translate operating experience into preventive practices and demonstrate their effectiveness in training or practice settings.",
+      "aspectIds": [
+        "OBS-013-A",
+        "OBS-014-A",
+        "OBS-015-A"
+      ],
+      "status": "candidate",
+      "significance": "Demonstrated learning in practice; sustained plant-wide performance not established.",
+      "limitations": "Small fictional sample; validate breadth, applicability and significance before approval.",
+      "contributingFactors": [],
+      "reviewHistory": []
+    }
+  ]
+}
